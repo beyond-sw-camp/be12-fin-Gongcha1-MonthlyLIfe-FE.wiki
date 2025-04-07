@@ -1,3 +1,6 @@
+# 백엔드 페이지
+[백엔드 github 바로가기](https://github.com/beyond-sw-camp/be12-fin-Gongcha1-MonthlyLIfe-BE)
+
 # 패키지 구조
 
 [패키지 구조 바로가기](https://github.com/beyond-sw-camp/be12-fin-Gongcha1-MonthlyLIfe-FE/wiki/Package)
